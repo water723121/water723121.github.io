@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自然之力 - 阈限空间</title>
+    <style>
+        /* 复制相同的样式，为节省篇幅这里略，实际使用时请复制 index.html 中 <style> 的全部内容 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="nature.html">自然之力</a>
+            <a href="treasure.html">宝藏传说</a>
+            <a href="ruins.html">废墟探索</a>
+            <a href="gray.html">灰色领域</a>
+            <a href="mystery.html">神秘与超自然</a>
+            <a href="toolbox.html">认知工具箱</a>
+            <a href="journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>🌪️ 自然之力</h1>
+        <p style="margin-top: 16px; color: #b9c3e0;">追风、逐火、与野性共振。这里记录我与地球最原始力量的直面。</p>
+    </div>
+    <!-- 内容卡片列表，以后新增文章就复制这个 .card 块 -->
+    <div class="card">
+        <h3>📅 2025.05.15 - 俄克拉荷马州追风日记</h3>
+        <p>今天在 stormchase 团队中亲眼目睹了 EF2 级龙卷风诞生。风速估算约180km/h，从积雨云墙到触地只用了4分钟。危险但震撼。团队配合默契，老气象员的一句话让我印象深刻：“敬畏它，但不要恐惧它。”</p>
+        <span class="tag">龙卷风</span> <span class="tag">风暴追逐</span>
+    </div>
+    <div class="card">
+        <h3>📅 2025.04.02 - 冰岛火山熔岩徒步</h3>
+        <p>在法格拉达尔火山裂隙，穿着隔热服接近流动的熔岩。鞋底被烫软，空气热得像烤箱。亲眼看到大地在呼吸。</p>
+        <span class="tag">火山</span> <span class="tag">极限徒步</span>
+    </div>
+    <div class="card">
+        <h3>📅 2025.03.10 - 与狼同行：罗马尼亚喀尔巴阡山脉</h3>
+        <p>跟随野化项目研究员，夜间用热成像观察野生狼群。领头的母狼在月光下回望我们，那一刻我们不是入侵者，只是沉默的过客。</p>
+        <span class="tag">动物行为</span> <span class="tag">野外观察</span>
+    </div>
+    <footer>© 阈限空间 · 自然之力 · 持续更新中</footer>
+</div>
+</body>
+</html>

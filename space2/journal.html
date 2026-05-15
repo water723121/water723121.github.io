@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日志 - 阈限空间</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #e2e8ff; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; line-height: 1.6; }
+        .tag { display: inline-block; background: rgba(108,142,255,0.2); border-radius: 40px; font-size: 0.7rem; padding: 4px 12px; color: #b7ccff; margin-right: 8px; margin-top: 8px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; margin-bottom: 16px; }
+        .page-header p { color: #b9c3e0; margin-left: 24px; }
+        @media (max-width: 700px) { .navbar { flex-direction: column; gap: 16px; } .page-header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="./index.html">首页</a>
+            <a href="./nature.html">自然之力</a>
+            <a href="./treasure.html">宝藏传说</a>
+            <a href="./ruins.html">废墟探索</a>
+            <a href="./gray.html">灰色领域</a>
+            <a href="./mystery.html">神秘与超自然</a>
+            <a href="./toolbox.html">认知工具箱</a>
+            <a href="./journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>📔 探险日志</h1>
+        <p>个人真实经历、思考碎片、以及那些尚未成为“攻略”的零散记忆。</p>
+    </div>
+    <div class="card">
+        <h3>📅 2025.05.10 - 第一次追风：我为什么开始这件事</h3>
+        <p>坐在俄克拉荷马州的皮卡后座，雷达屏幕上的红色回波越来越近。那一刻我突然明白：我不是在“追求刺激”，而是在寻找一种能让我完全专注、忘记日常焦虑的状态。当一个EF1级龙卷风在400米外接地时，我反而觉得平静。</p>
+        <span class="tag">追风日记</span> <span class="tag">第一次</span>
+    </div>
+    <div class="card">
+        <h3>📅 2025.04.18 - 废墟中的陌生人</h3>
+        <p>在沃德兰游乐园遇到一个独自拍摄的中年人。他说他每年都来，拍了十二年。问他为什么，他说：“我想记录它一点一点被时间吃掉。”我们没有交换联系方式，但那种沉默的默契，比很多饭局上的热络更真实。</p>
+        <span class="tag">废墟</span> <span class="tag">偶遇</span>
+    </div>
+    <div class="card">
+        <h3>📅 2025.03.22 - 关于“过命之交”的思考</h3>
+        <p>我在论坛上发了一个帖子：“如果你在探险中受了重伤，你觉得队里谁会把你背出去？” 70%的人回答“不知道”。只有一个人说：“我背过，所以我知道。” 后来我约他喝了一次酒。他是我见过最沉默的人，也是我愿意把命交给他的人。</p>
+        <span class="tag">思考</span> <span class="tag">同伴</span>
+    </div>
+    <div class="card">
+        <h3>📅 2025.03.05 - 认知升级：从“奇遇清单”到“系统知识”</h3>
+        <p>最开始我只想要一份“去危险地方”的清单。后来我发现，没有气象学知识的追风，就像没有罗盘的航海。这个认知转变本身，才是我最大的奇遇。于是我开始了每周一节的气象课程。</p>
+        <span class="tag">学习笔记</span> <span class="tag">心得</span>
+    </div>
+    <footer>© 阈限空间 · 探险日志 · 不定期更新</footer>
+</div>
+</body>
+</html>

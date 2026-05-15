@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>认知工具箱 - 阈限空间</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #e2e8ff; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; line-height: 1.6; }
+        .tag { display: inline-block; background: rgba(108,142,255,0.2); border-radius: 40px; font-size: 0.7rem; padding: 4px 12px; color: #b7ccff; margin-right: 8px; margin-top: 8px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; margin-bottom: 16px; }
+        .page-header p { color: #b9c3e0; margin-left: 24px; }
+        @media (max-width: 700px) { .navbar { flex-direction: column; gap: 16px; } .page-header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="./index.html">首页</a>
+            <a href="./nature.html">自然之力</a>
+            <a href="./treasure.html">宝藏传说</a>
+            <a href="./ruins.html">废墟探索</a>
+            <a href="./gray.html">灰色领域</a>
+            <a href="./mystery.html">神秘与超自然</a>
+            <a href="./toolbox.html">认知工具箱</a>
+            <a href="./journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>🧠 认知工具箱</h1>
+        <p>硬技能、心理建设、知识框架——成为值得信赖的探险者。</p>
+    </div>
+    <div class="card">
+        <h3>📡 气象雷达判读入门</h3>
+        <p>龙卷风追逐者的核心技能：识别钩状回波、分辨中气旋特征、判断风暴移动方向。推荐资源：NOAA气象培训、GRLevelX软件实操、以及Stormtrack论坛的真实案例分析。</p>
+        <span class="tag">气象极客</span> <span class="tag">技能树</span> <span class="tag">免费资源</span>
+    </div>
+    <div class="card">
+        <h3>📚 寻宝猎人的历史考据法</h3>
+        <p>从古老的家族传说变成可执行的搜索计划：查阅地契档案、老地图叠加分析、口述史采信规则、以及如何分辨“真实线索”与“后人编造”。案例：橡树岛的文献考据争议。</p>
+        <span class="tag">历史研究</span> <span class="tag">档案学</span> <span class="tag">寻宝方法论</span>
+    </div>
+    <div class="card">
+        <h3>🏕️ 极端环境野外生存清单</h3>
+        <p>10件不可妥协的装备：卫星信标(PLB)、三层着装法、水过滤器、头灯与备用电池、急救包(含止血带)、打火石、防风火柴、压缩干粮、多工具钳、以及——纸质地图。缺一不可。</p>
+        <span class="tag">野外生存</span> <span class="tag">装备清单</span> <span class="tag">安全第一</span>
+    </div>
+    <div class="card">
+        <h3>🤝 筛选“过命之交”：压力测试清单</h3>
+        <p>从熟人到同伴的三阶段测试：低压任务（共同组装装备）、可控意外（假装丢失必需品）、利益考验（分配发现物）。观察对方在抱怨、恐慌还是解决问题。详情可参考本站《同行者联盟》板块。</p>
+        <span class="tag">队友筛选</span> <span class="tag">风险评估</span> <span class="tag">长期合作</span>
+    </div>
+    <div class="card">
+        <h3>📖 如何搭建自己的“知识骨架”</h3>
+        <p>从通识入门到深度钻研：推荐《牛津通识读本》系列、Crash Course频道、以及问题驱动学习法。用数字笔记（Obsidian/Notion）建立跨学科连接器，让知识自行生长。</p>
+        <span class="tag">学习法</span> <span class="tag">知识管理</span> <span class="tag">终身成长</span>
+    </div>
+    <footer>© 阈限空间 · 认知工具箱 · 不断更新</footer>
+</div>
+</body>
+</html>

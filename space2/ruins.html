@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>废墟探索 - 阈限空间</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #e2e8ff; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; line-height: 1.6; }
+        .tag { display: inline-block; background: rgba(108,142,255,0.2); border-radius: 40px; font-size: 0.7rem; padding: 4px 12px; color: #b7ccff; margin-right: 8px; margin-top: 8px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; margin-bottom: 16px; }
+        .page-header p { color: #b9c3e0; margin-left: 24px; }
+        @media (max-width: 700px) { .navbar { flex-direction: column; gap: 16px; } .page-header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="./index.html">首页</a>
+            <a href="./nature.html">自然之力</a>
+            <a href="./treasure.html">宝藏传说</a>
+            <a href="./ruins.html">废墟探索</a>
+            <a href="./gray.html">灰色领域</a>
+            <a href="./mystery.html">神秘与超自然</a>
+            <a href="./toolbox.html">认知工具箱</a>
+            <a href="./journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>🏚️ 废墟探索</h1>
+        <p>被人类遗弃的地方，被时间凝固的遗迹，以及文明消退后自然重新接管的美学。</p>
+    </div>
+    <div class="card">
+        <h3>🎢 北京·沃德兰游乐园</h3>
+        <p>原规划为亚洲最大的游乐园，却从未开门营业。残破的城堡、生锈的过山车轨道、被荒草淹没的广场——一座关于“未完成的欢乐”的巨大纪念碑。</p>
+        <span class="tag">北京</span> <span class="tag">废弃游乐园</span> <span class="tag">反乌托邦</span>
+    </div>
+    <div class="card">
+        <h3>🪨 甘肃·博罗转井镇</h3>
+        <p>曾经的石油小镇，因《九层妖塔》取景而闻名。残垣断壁在戈壁荒漠中延伸，废弃的学校、影院和供销社凝固在90年代的风沙里。</p>
+        <span class="tag">甘肃</span> <span class="tag">石油小镇</span> <span class="tag">电影取景地</span>
+    </div>
+    <div class="card">
+        <h3>⛏️ 北京·王平煤矿</h3>
+        <p>京西废弃的大型煤矿，完整保留着煤仓、选煤楼、铁路和工人宿舍。工业时代的骨骼裸露在阳光下，每一步都踩在重工业的遗梦里。</p>
+        <span class="tag">北京</span> <span class="tag">工业废墟</span> <span class="tag">免费可入</span>
+    </div>
+    <div class="card">
+        <h3>🇯🇵 日本·奈良梦境废墟</h3>
+        <p>深山树林中的废弃游乐园，摩天轮被藤蔓缠绕，旋转木马锈迹斑斑。日式“物哀”美学的极致呈现——越美丽，越荒凉。</p>
+        <span class="tag">日本</span> <span class="tag">废弃游乐园</span> <span class="tag">物哀美学</span>
+    </div>
+    <div class="card">
+        <h3>💀 巴黎地下墓穴（非法段）</h3>
+        <p>600万具骸骨堆砌的迷宫，仅开放1.7公里。暗网地图和隐藏入口通往未被开放的区域——没有照明、没有信号、只有死亡砌成的墙壁。需要胆量、装备和避开巡逻的技巧。</p>
+        <span class="tag">巴黎</span> <span class="tag">地下墓穴</span> <span class="tag">高风险</span>
+    </div>
+    <footer>© 阈限空间 · 废墟探索 · 持续更新中</footer>
+</div>
+</body>
+</html>

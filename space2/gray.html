@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>灰色领域 - 阈限空间</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #e2e8ff; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; line-height: 1.6; }
+        .tag { display: inline-block; background: rgba(108,142,255,0.2); border-radius: 40px; font-size: 0.7rem; padding: 4px 12px; color: #b7ccff; margin-right: 8px; margin-top: 8px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; margin-bottom: 16px; }
+        .page-header p { color: #b9c3e0; margin-left: 24px; }
+        @media (max-width: 700px) { .navbar { flex-direction: column; gap: 16px; } .page-header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="./index.html">首页</a>
+            <a href="./nature.html">自然之力</a>
+            <a href="./treasure.html">宝藏传说</a>
+            <a href="./ruins.html">废墟探索</a>
+            <a href="./gray.html">灰色领域</a>
+            <a href="./mystery.html">神秘与超自然</a>
+            <a href="./toolbox.html">认知工具箱</a>
+            <a href="./journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>🌫️ 灰色领域</h1>
+        <p>法律与道德的边缘、规则模糊的地带、人性博弈的暗面——以观察者视角，保持距离，保持清醒。</p>
+    </div>
+    <div class="card">
+        <h3>🏎️ 地下午夜赛车：迪拜与东京</h3>
+        <p>非法街头赛车的两个圣地。迪拜的沙漠高速、东京的湾岸线，改装车以300km/h穿梭于城市边缘。参与者极少谈论这些夜晚，但每一场都有赌注、有规则、有属于地下世界的荣誉感。</p>
+        <span class="tag">地下赛车</span> <span class="tag">观察者记录</span> <span class="tag">不鼓励参与</span>
+    </div>
+    <div class="card">
+        <h3>📜 古董灰色市场：来历不明的文物</h3>
+        <p>合法拍卖行与黑市之间，有一片模糊地带。某些“中间人”专门处理来源存疑的文物——可能是战乱地区流出的、未经登记的私人收藏、或家族遗产。每一件古董背后，都可能有一段无法追踪的旅程。</p>
+        <span class="tag">古董掮客</span> <span class="tag">来源存疑</span> <span class="tag">文化伦理</span>
+    </div>
+    <div class="card">
+        <h3>🌐 暗网社区人类学观察</h3>
+        <p>不完全用于非法交易。某些论坛聚集着追求绝对匿名的人——告解者、隐私偏执狂、政治敏感者、或单纯不想被算法标记的人。那里的规则自成一格，信任是唯一货币。</p>
+        <span class="tag">暗网社群</span> <span class="tag">匿名生态</span> <span class="tag">人类学视角</span>
+    </div>
+    <div class="card">
+        <h3>🛡️ 私人安保的灰色边界</h3>
+        <p>某些不受监管的安保公司，为夜场、地下赌场甚至民间讨债提供“秩序维护”。工作人员未必违法，但每天都在接触暴力的边缘。他们的工作手册上不会写“合法”，只会写“有效”。</p>
+        <span class="tag">私人安保</span> <span class="tag">暴力边缘</span> <span class="tag">职业观察</span>
+    </div>
+    <footer>© 阈限空间 · 灰色领域 · 观察者记录，不构成任何建议</footer>
+</div>
+</body>
+</html>

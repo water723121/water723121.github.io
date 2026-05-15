@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宝藏传说 - 阈限空间</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #0a0c12; font-family: 'Segoe UI', system-ui, sans-serif; color: #eef2ff; line-height: 1.5; background-image: linear-gradient(rgba(45,45,80,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(45,45,80,0.2) 1px, transparent 1px); background-size: 50px 50px; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .logo { font-size: 1.7rem; font-weight: 700; color: #e0b3ff; }
+        .logo span { color: #b9c7ff; }
+        .nav-links { display: flex; gap: 28px; flex-wrap: wrap; }
+        .nav-links a { color: #cbd5f0; text-decoration: none; transition: 0.2s; }
+        .nav-links a:hover { color: #ffffff; }
+        .btn { display: inline-block; background: rgba(108,142,255,0.15); border: 1px solid rgba(108,142,255,0.5); padding: 8px 20px; border-radius: 60px; color: #d9e2ff; font-weight: 500; text-decoration: none; transition: 0.25s; }
+        .btn-primary { background: #5f7ef2; border-color: #8ba4ff; color: white; box-shadow: 0 4px 12px rgba(95,126,242,0.3); }
+        .btn-primary:hover { background: #4c6ae0; transform: translateY(-2px); }
+        .card { background: #141824; border: 1px solid rgba(255,255,255,0.08); border-radius: 32px; padding: 26px 24px; transition: 0.25s; margin-bottom: 24px; }
+        .card:hover { transform: translateY(-4px); border-color: rgba(108,142,255,0.5); background: #1a1f2e; }
+        .card h3 { font-size: 1.6rem; margin-bottom: 12px; color: #e2e8ff; }
+        .card p { color: #b5c2e0; margin-bottom: 12px; line-height: 1.6; }
+        .tag { display: inline-block; background: rgba(108,142,255,0.2); border-radius: 40px; font-size: 0.7rem; padding: 4px 12px; color: #b7ccff; margin-right: 8px; margin-top: 8px; }
+        footer { text-align: center; padding: 40px 0 50px; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.8rem; color: #7f8aa8; }
+        .page-header { padding: 40px 0 20px; }
+        .page-header h1 { font-size: 2.5rem; border-left: 4px solid #6c8eff; padding-left: 20px; margin-bottom: 16px; }
+        .page-header p { color: #b9c3e0; margin-left: 24px; }
+        @media (max-width: 700px) { .navbar { flex-direction: column; gap: 16px; } .page-header h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="navbar">
+        <div class="logo">阈限空间<span> · 奇遇地图</span></div>
+        <div class="nav-links">
+            <a href="./index.html">首页</a>
+            <a href="./nature.html">自然之力</a>
+            <a href="./treasure.html">宝藏传说</a>
+            <a href="./ruins.html">废墟探索</a>
+            <a href="./gray.html">灰色领域</a>
+            <a href="./mystery.html">神秘与超自然</a>
+            <a href="./toolbox.html">认知工具箱</a>
+            <a href="./journal.html">日志</a>
+        </div>
+    </div>
+    <div class="page-header">
+        <h1>🏴‍☠️ 宝藏传说</h1>
+        <p>埋藏的历史、未解之谜、寻宝者的执念——黄金与诅咒从未远去。</p>
+    </div>
+    <div class="card">
+        <h3>📜 橡树岛“钱坑”：七人将死之谜</h3>
+        <p>位于加拿大新斯科舍省的橡树岛，传说埋藏着海盗宝藏、莎士比亚手稿或圣殿骑士团圣物。1795年至今，已有6人在挖掘中丧生，诅咒说“第七人死后宝藏才会现身”。2025年最新探测显示，地下60米处存在大型金属异常体，新一轮钻探计划于年底启动。</p>
+        <span class="tag">橡树岛</span> <span class="tag">诅咒之谜</span> <span class="tag">持续挖掘中</span>
+    </div>
+    <div class="card">
+        <h3>🗺️ 可可岛：海盗黄金的终极藏身处</h3>
+        <p>《金银岛》的原型岛屿，传说利马宝藏——包括圣母像、纯金祭坛和无数珠宝——被藏于此。哥斯达黎加政府近年开放了有限度的探测许可，一支国际联合探险队计划2026年深入岛上未被探索的洞穴系统。</p>
+        <span class="tag">海盗传说</span> <span class="tag">可可岛</span> <span class="tag">金银岛原型</span>
+    </div>
+    <div class="card">
+        <h3>💰 张献忠“江口沉银”：从传说到考古</h3>
+        <p>明末农民军首领张献忠兵败时，在四川江口镇沉船藏宝。三百多年间只是民谣，直到2016年考古发掘出水数万件金银器，证实了“石牛对石鼓，银子万万五”的传说。目前仍有大量区域待探。</p>
+        <span class="tag">江口沉银</span> <span class="tag">已证实传说</span> <span class="tag">考古发现</span>
+    </div>
+    <div class="card">
+        <h3>⛵ 圣荷西号沉船：价值220亿美元的争议</h3>
+        <p>1708年，西班牙帆船“圣荷西号”在哥伦比亚近海被英军击沉，船上载有金、银、绿宝石等价值约220亿美元的财宝。2015年残骸被找到，但哥伦比亚、西班牙和打捞公司之间的所有权争端尚未解决。</p>
+        <span class="tag">沉船宝藏</span> <span class="tag">主权争议</span> <span class="tag">尚未打捞</span>
+    </div>
+    <footer>© 阈限空间 · 宝藏传说 · 持续更新中</footer>
+</div>
+</body>
+</html>
